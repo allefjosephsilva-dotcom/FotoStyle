@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfólio — Seu Nome</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Seu Nome • Fotografia</div>
+    <nav>
+      <button id="themeBtn" class="btn">Tema</button>
+      <a href="#upload" class="btn">Upload</a>
+      <a href="albums/sample-album.html" class="btn">Álbuns</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div class="uploader" id="upload">
+        <h2>Enviar fotos (alta resolução)</h2>
+        <form id="uploadForm">
+          <input id="title" placeholder="Título da foto" />
+          <input id="tags" placeholder="Tags (separadas por vírgula)" />
+          <label class="checkbox"><input type="checkbox" id="phoneBadge" checked/> Marcar como: feita com celular</label>
+          <input type="file" id="files" accept="image/*" multiple />
+          <select id="albumSelect">
+            <option value="default">Sem álbum / Destaques</option>
+          </select>
+          <div class="upload-actions">
+            <button type="submit" class="btn primary">Enviar</button>
+            <button type="button" id="clearGallery" class="btn">Limpar galerias (local)</button>
+          </div>
+        </form>
+        <p class="hint">As imagens são carregadas no browser (localStorage). Para publicar, faça o upload dos arquivos originais no repositório / server.</p>
+      </div>
+
+      <div class="appearance">
+        <h3>Personalizar tema e fundo</h3>
+        <label>Paleta: <input type="color" id="accentColor" value="#ff3b3b" /></label>
+        <label>Fundo: <input type="text" id="bgUrl" placeholder="URL da imagem de fundo (ou vazio)"/></label>
+        <button id="applyAppearance" class="btn">Aplicar</button>
+      </div>
+    </section>
+
+    <section class="gallery-section">
+      <h2>Galeria</h2>
+      <div id="albumsBar" class="albums-bar"></div>
+      <div id="gallery" class="gallery"></div>
+
+      <div id="viewer" class="viewer hidden">
+        <button id="closeViewer" class="viewer-close">✕</button>
+        <img id="viewerImg" alt="" />
+        <div class="viewer-info">
+          <h3 id="viewerTitle"></h3>
+          <p id="viewerMeta"></p>
+          <div class="viewer-actions">
+            <button id="likeBtn" class="btn">❤ <span id="likeCount">0</span></button>
+            <button id="highlightBtn" class="btn">⭐ Destaque</button>
+            <a id="downloadBtn" class="btn" download>Baixar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">Feito por você • <small>Destaque automaticamente "Feita com celular" quando marcada</small></footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

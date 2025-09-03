@@ -1,0 +1,21 @@
+:root{
+  --bg:#0f1724;
+  --surface:#0b1220;
+  --accent:#ff3b3b;
+  --muted:#94a3b8;
+  --text:#e6eef8;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,system-ui;background:var(--bg);color:var(--text)}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:rgba(255,255,255,0.02);backdrop-filter:blur(4px)}
+.brand{font-weight:700}
+.btn{border:0;background:transparent;padding:8px 12px;border-radius:8px;color:var(--text);cursor:pointer}
+.btn.primary{background:var(--accent);color:#fff}
+.container{display:grid;grid-template-columns:320px 1fr;gap:20px;padding:18px}
+.controls{padding:12px}
+.gallery-section{padding:12px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.thumb{position:relative;border-radius:12px;overflow:hidden;background:#091027}
+.thumb img{width:100%;height:220px;object-fit:cover;display:block}
+.phone-badge{position:absolute;right:8px;top:8px;background:rgba(0,0,0,0.5);padding:4px 8px;border-radius:999px;font-size:12px;color:white}
+.footer{text-align:center;padding:12px;color:var(--muted)}
